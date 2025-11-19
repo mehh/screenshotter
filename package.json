@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "wget": "^0.0.1"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.27.0"
+  }
+}

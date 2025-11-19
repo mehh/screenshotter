@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Screenshots and output
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# URL files (use urls.txt.example)
+urls.txt
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+
